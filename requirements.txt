@@ -1,0 +1,5 @@
+numpy<2.6
+scipy
+scikit-learn
+soundfile
+tensorflow

@@ -1,0 +1,102 @@
+{
+ "NorthBc": {
+  "0": {
+   "fant_med_grense_fra_merkede": null,
+   "hoppet_over_med_grense_fra_merkede": null,
+   "auc": 0.757,
+   "hopp_over_ved_95": 0.205,
+   "hopp_over_ved_90": 0.348,
+   "hopp_over_ved_80": 0.575
+  },
+  "25": {
+   "fant_med_grense_fra_merkede": null,
+   "hoppet_over_med_grense_fra_merkede": null,
+   "auc": 0.83,
+   "hopp_over_ved_95": 0.44,
+   "hopp_over_ved_90": 0.59,
+   "hopp_over_ved_80": 0.725
+  },
+  "50": {
+   "fant_med_grense_fra_merkede": 0.932,
+   "hoppet_over_med_grense_fra_merkede": 0.556,
+   "auc": 0.852,
+   "hopp_over_ved_95": 0.523,
+   "hopp_over_ved_90": 0.645,
+   "hopp_over_ved_80": 0.769
+  },
+  "100": {
+   "fant_med_grense_fra_merkede": 0.936,
+   "hoppet_over_med_grense_fra_merkede": 0.566,
+   "auc": 0.871,
+   "hopp_over_ved_95": 0.57,
+   "hopp_over_ved_90": 0.695,
+   "hopp_over_ved_80": 0.791
+  },
+  "200": {
+   "fant_med_grense_fra_merkede": 0.949,
+   "hoppet_over_med_grense_fra_merkede": 0.584,
+   "auc": 0.876,
+   "hopp_over_ved_95": 0.594,
+   "hopp_over_ved_90": 0.714,
+   "hopp_over_ved_80": 0.801
+  },
+  "400": {
+   "fant_med_grense_fra_merkede": 0.94,
+   "hoppet_over_med_grense_fra_merkede": 0.623,
+   "auc": 0.885,
+   "hopp_over_ved_95": 0.597,
+   "hopp_over_ved_90": 0.707,
+   "hopp_over_ved_80": 0.816
+  }
+ },
+ "WVanIsl": {
+  "0": {
+   "fant_med_grense_fra_merkede": null,
+   "hoppet_over_med_grense_fra_merkede": null,
+   "auc": 0.768,
+   "hopp_over_ved_95": 0.199,
+   "hopp_over_ved_90": 0.388,
+   "hopp_over_ved_80": 0.584
+  },
+  "25": {
+   "fant_med_grense_fra_merkede": null,
+   "hoppet_over_med_grense_fra_merkede": null,
+   "auc": 0.85,
+   "hopp_over_ved_95": 0.5,
+   "hopp_over_ved_90": 0.629,
+   "hopp_over_ved_80": 0.751
+  },
+  "50": {
+   "fant_med_grense_fra_merkede": 0.936,
+   "hoppet_over_med_grense_fra_merkede": 0.535,
+   "auc": 0.879,
+   "hopp_over_ved_95": 0.585,
+   "hopp_over_ved_90": 0.703,
+   "hopp_over_ved_80": 0.808
+  },
+  "100": {
+   "fant_med_grense_fra_merkede": 0.972,
+   "hoppet_over_med_grense_fra_merkede": 0.525,
+   "auc": 0.9,
+   "hopp_over_ved_95": 0.648,
+   "hopp_over_ved_90": 0.741,
+   "hopp_over_ved_80": 0.845
+  },
+  "200": {
+   "fant_med_grense_fra_merkede": 0.964,
+   "hoppet_over_med_grense_fra_merkede": 0.59,
+   "auc": 0.911,
+   "hopp_over_ved_95": 0.673,
+   "hopp_over_ved_90": 0.782,
+   "hopp_over_ved_80": 0.86
+  },
+  "400": {
+   "fant_med_grense_fra_merkede": 0.964,
+   "hoppet_over_med_grense_fra_merkede": 0.602,
+   "auc": 0.915,
+   "hopp_over_ved_95": 0.674,
+   "hopp_over_ved_90": 0.782,
+   "hopp_over_ved_80": 0.862
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "klipp": {
+  "CarmanahPt": {
+   "kall": 175,
+   "uten": 141,
+   "filer": 100,
+   "dager": 11,
+   "dager_med_kall": 10
+  },
+  "NorthBc": {
+   "kall": 863,
+   "uten": 813,
+   "filer": 485,
+   "dager": 98,
+   "dager_med_kall": 47
+  },
+  "StraitofGeorgia": {
+   "kall": 161,
+   "uten": 48,
+   "filer": 40,
+   "dager": 31,
+   "dager_med_kall": 24
+  },
+  "WVanIsl": {
+   "kall": 771,
+   "uten": 1041,
+   "filer": 478,
+   "dager": 192,
+   "dager_med_kall": 96
+  }
+ },
+ "valg": {
+  "C": 1e-05,
+  "skala_per_sted": true,
+  "auc": 0.878,
+  "lytteandel_95": 0.874,
+  "auc_per_sted": [
+   0.906,
+   0.891,
+   0.887,
+   0.901,
+   0.804
+  ]
+ },
+ "Perch, låst valg": {
+  "CarmanahPt": {
+   "auc": [
+    0.848,
+    0.784,
+    0.904
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.028,
+    0.0,
+    0.383
+   ]
+  },
+  "NorthBc": {
+   "auc": [
+    0.781,
+    0.75,
+    0.811
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.261,
+    0.171,
+    0.324
+   ]
+  },
+  "StraitofGeorgia": {
+   "auc": [
+    0.822,
+    0.729,
+    0.898
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.188,
+    0.043,
+    0.371
+   ]
+  },
+  "WVanIsl": {
+   "auc": [
+    0.78,
+    0.752,
+    0.81
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.232,
+    0.183,
+    0.362
+   ]
+  },
+  "snitt": {
+   "auc": 0.808,
+   "andel_uten_kall_som_kan_hoppes_over": 0.177
+  }
+ },
+ "Enkle lydmål + boosting": {
+  "CarmanahPt": {
+   "auc": [
+    0.783,
+    0.695,
+    0.858
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.121,
+    0.0,
+    0.451
+   ]
+  },
+  "NorthBc": {
+   "auc": [
+    0.592,
+    0.55,
+    0.631
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.148,
+    0.106,
+    0.181
+   ]
+  },
+  "StraitofGeorgia": {
+   "auc": [
+    0.688,
+    0.545,
+    0.82
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.104,
+    0.0,
+    0.445
+   ]
+  },
+  "WVanIsl": {
+   "auc": [
+    0.54,
+    0.506,
+    0.576
+   ],
+   "andel_uten_kall_som_kan_hoppes_over": [
+    0.076,
+    0.051,
+    0.105
+   ]
+  },
+  "snitt": {
+   "auc": 0.651,
+   "andel_uten_kall_som_kan_hoppes_over": 0.112
+  }
+ }
+}

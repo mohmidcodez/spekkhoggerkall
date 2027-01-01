@@ -1,0 +1,118 @@
+{
+ "steder": {
+  "BarkleyCanyon": {
+   "klipp_med": 381,
+   "klipp_uten": 400,
+   "dager": 44,
+   "delinger": 20,
+   "auc_uten": 0.806,
+   "hopp_over_uten_ved_95": 0.416,
+   "auc_med": 0.91,
+   "hopp_over_med_ved_95": 0.656,
+   "kall_funnet": 0.906,
+   "hoppet_over": 0.674,
+   "kall_blant_merkede": 49.05,
+   "kall_funnet_10_90": [
+    0.754,
+    0.994
+   ],
+   "hoppet_over_10_90": [
+    0.452,
+    0.805
+   ]
+  },
+  "HaroStraitNorth": {
+   "klipp_med": 400,
+   "klipp_uten": 253,
+   "dager": 51,
+   "delinger": 20,
+   "auc_uten": 0.947,
+   "hopp_over_uten_ved_95": 0.732,
+   "auc_med": 0.965,
+   "hopp_over_med_ved_95": 0.856,
+   "kall_funnet": 0.921,
+   "hoppet_over": 0.899,
+   "kall_blant_merkede": 61.0,
+   "kall_funnet_10_90": [
+    0.879,
+    0.967
+   ],
+   "hoppet_over_10_90": [
+    0.827,
+    0.97
+   ]
+  },
+  "StrGeoN": {
+   "klipp_med": 373,
+   "klipp_uten": 114,
+   "dager": 8,
+   "delinger": 20,
+   "auc_uten": 0.951,
+   "hopp_over_uten_ved_95": 0.687,
+   "auc_med": 0.971,
+   "hopp_over_med_ved_95": 0.866,
+   "kall_funnet": 0.954,
+   "hoppet_over": 0.81,
+   "kall_blant_merkede": 76.25,
+   "kall_funnet_10_90": [
+    0.919,
+    0.984
+   ],
+   "hoppet_over_10_90": [
+    0.643,
+    0.921
+   ]
+  },
+  "StrGeoS": {
+   "klipp_med": 400,
+   "klipp_uten": 306,
+   "dager": 9,
+   "delinger": 20,
+   "auc_uten": 0.855,
+   "hopp_over_uten_ved_95": 0.325,
+   "auc_med": 0.922,
+   "hopp_over_med_ved_95": 0.663,
+   "kall_funnet": 0.936,
+   "hoppet_over": 0.665,
+   "kall_blant_merkede": 59.0,
+   "kall_funnet_10_90": [
+    0.874,
+    0.977
+   ],
+   "hoppet_over_10_90": [
+    0.441,
+    0.846
+   ]
+  },
+  "SwanChan": {
+   "klipp_med": 400,
+   "klipp_uten": 400,
+   "dager": 11,
+   "delinger": 20,
+   "auc_uten": 0.912,
+   "hopp_over_uten_ved_95": 0.607,
+   "auc_med": 0.945,
+   "hopp_over_med_ved_95": 0.779,
+   "kall_funnet": 0.913,
+   "hoppet_over": 0.794,
+   "kall_blant_merkede": 56.35,
+   "kall_funnet_10_90": [
+    0.843,
+    0.991
+   ],
+   "hoppet_over_10_90": [
+    0.588,
+    0.945
+   ]
+  }
+ },
+ "snitt": {
+  "auc_uten": 0.894,
+  "hopp_over_uten_ved_95": 0.553,
+  "auc_med": 0.943,
+  "hopp_over_med_ved_95": 0.764,
+  "kall_funnet": 0.926,
+  "hoppet_over": 0.768
+ },
+ "bekreftet": true
+}
